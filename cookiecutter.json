@@ -1,12 +1,13 @@
 {
 	"author": "Jared Lumpe",
-	"author_email": "author@example.com",
-	"project_name": "Python Skeleton Package",
+	"author_email": "jared@jaredlumpe.com",
+	"project_name": "My package",
 	"project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-') }}",
 	"package_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
-	"project_short_description": "Base template for a Python package.",
-	"version": "0.1",
+	"project_short_description": "Your description goes here.",
+	"license": ["MIT", "none"],
+	"version": "0.1.0",
 	"github_username": "jlumpe",
 	"project_url": "https://github.com/{{cookiecutter.github_username}}/{{cookiecutter.project_slug}}",
-	"min_python": "3.10"
+	"min_python": "3.12"
 }

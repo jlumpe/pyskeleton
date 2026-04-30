@@ -1,9 +1,9 @@
 # pyskeleton
-Skeleton Python project
+
+Cookiecutter for new Python projects.
 
 
 ## Creating a project from the skeleton
-
 
 ### Initialize project directory with cookiecutter
 
@@ -14,8 +14,6 @@ Install the [cookiecutter](https://github.com/audreyr/cookiecutter) tool, then r
 
 ### After running cookiecutter
 
-- [ ] Update `setup.py`
-  - [ ] Update license.
+- [ ] Update `pyproject.toml`
   - [ ] Add requirements.
-- [ ] Add any additional package data to `MANIFEST.in`.
-- [ ] Add `LICENSE` file.
+- [ ] Add `LICENSE` file if needed.

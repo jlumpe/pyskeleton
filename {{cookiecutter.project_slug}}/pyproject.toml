@@ -1,19 +1,29 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
+
+# -------------------------------------------- Project ------------------------------------------- #
 
 [project]
 name = "{{ cookiecutter.project_slug }}"
 authors = [
-  {name = "{{ cookiecutter.author }}", email = "{{ cookiecutter.author_email }}"},
+	{name = "{{ cookiecutter.author }}", email = "{{ cookiecutter.author_email }}"},
 ]
 description = "{{ cookiecutter.project_short_description }}"
 readme = "README.md"
+{%- if cookiecutter.license != "none" %}
+license = "{{ cookiecutter.license }}"
+{%- else %}
+# PyPI rejects uploads with this classifier, preventing accidental publishing.
+classifiers = ["Private :: Do Not Upload"]
+{%- endif %}
 
 # Get version number dynamically (see [tool.setuptools.dynamic])
 dynamic = ["version"]
 
+
+# ----------------------------------------- Dependencies ----------------------------------------- #
 
 requires-python = ">={{ cookiecutter.min_python }}"
 dependencies = [
@@ -23,6 +33,17 @@ dependencies = [
 [project.optional-dependencies]
 # cli = ["click"]
 
+
+# Development dependencies
+# uv syncs this group by default.
+[dependency-groups]
+dev = [
+	"pytest",
+	"ruff",
+]
+
+
+# ------------------------------------------ Additional ------------------------------------------ #
 
 [project.urls]
 Homepage = "{{ cookiecutter.project_url }}"
