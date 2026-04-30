@@ -58,3 +58,26 @@ Homepage = "{{ cookiecutter.project_url }}"
 # Set version from __version__ var in {{ cookiecutter.package_name }}.__init__.py.
 # See https://packaging.python.org/en/latest/discussions/single-source-version
 version = {attr = "{{ cookiecutter.package_name }}.__version__"}
+
+
+# ------------------------------------------------------------------------------------------------ #
+#                                               Tools                                              #
+# ------------------------------------------------------------------------------------------------ #
+
+# --------------------------------------------- Ruff --------------------------------------------- #
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+# Enable the same rule families flake8 enables by default (pycodestyle E/W + pyflakes F).
+select = ["E", "F", "W"]
+ignore = [
+	"W191",  # TABS ARE BETTER
+	"E101",  # indentation contains mixed spaces and tabs - spaces for alignment
+]
+
+[tool.ruff.format]
+indent-style = "tab"
+quote-style = "single"

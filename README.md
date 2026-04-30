@@ -7,7 +7,7 @@ Cookiecutter for new Python projects.
 
 ### Initialize project directory with cookiecutter
 
-Install the [cookiecutter](https://github.com/audreyr/cookiecutter) tool, then run
+Install the [cookiecutter](https://github.com/cookiecutter/cookiecutter) tool, then run
 
 `cookiecutter <this project url>`
 
