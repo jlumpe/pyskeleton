@@ -9,5 +9,6 @@
 	"version": "0.1.0",
 	"github_username": "jlumpe",
 	"project_url": "https://github.com/{{cookiecutter.github_username}}/{{cookiecutter.project_slug}}",
-	"min_python": "3.12"
+	"min_python": "3.12",
+	"_max_python": "3.15"
 }
