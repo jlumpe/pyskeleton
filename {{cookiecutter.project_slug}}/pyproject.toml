@@ -7,6 +7,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "{{ cookiecutter.project_slug }}"
+version = "{{ cookiecutter.version }}"
 authors = [
 	{name = "{{ cookiecutter.author }}", email = "{{ cookiecutter.author_email }}"},
 ]
@@ -18,9 +19,6 @@ license = "{{ cookiecutter.license }}"
 # PyPI rejects uploads with this classifier, preventing accidental publishing.
 classifiers = ["Private :: Do Not Upload"]
 {%- endif %}
-
-# Get version number dynamically (see [tool.setuptools.dynamic])
-dynamic = ["version"]
 
 
 # ----------------------------------------- Dependencies ----------------------------------------- #
@@ -52,12 +50,6 @@ Homepage = "{{ cookiecutter.project_url }}"
 
 [project.scripts]
 # my-cli = "{{ cookiecutter.package_name }}:cli"
-
-
-[tool.setuptools.dynamic]
-# Set version from __version__ var in {{ cookiecutter.package_name }}.__init__.py.
-# See https://packaging.python.org/en/latest/discussions/single-source-version
-version = {attr = "{{ cookiecutter.package_name }}.__version__"}
 
 
 # ------------------------------------------------------------------------------------------------ #
