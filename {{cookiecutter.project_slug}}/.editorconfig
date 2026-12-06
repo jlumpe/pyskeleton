@@ -4,12 +4,17 @@ root = true
 # Match all files...
 [*]
 end_of_line = lf
-
-# Python files
-[*.py]
 charset = utf-8
 indent_style = tab
 tab_width = 4
 insert_final_newline = true
 trim_trailing_whitespace = true
 
+[*.{yml,yaml}]
+# YAML does not allow tabs for indentation
+indent_style = space
+indent_size = 2
+
+[*.md]
+# Trailing whitespace is significant in Markdown (line breaks)
+trim_trailing_whitespace = false
